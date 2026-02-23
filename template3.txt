@@ -1,0 +1,5 @@
+Hola {name}, mi nombre es Juan Diego Rodríguez Guarín. Me comunico de parte de la gobernación de Antioquia de la secretaría del área de la infraestructura física y tecnológica, del proyecto de conectividad rural. 
+Espero que se encuentre muy bien, el motivo de mi mensaje es primeramente porque estamos haciendo una actalización de nuestros registros y para consultarle si cuenta con servicio de internet en la sede {school}, si sabe con que proveedor, si es beneficiario de alguna fundación o programa.
+¿Qué tipo de tecnología es, si es satelital, fibra óptica u otra? Y adicional, si me puede brindar fotos, de la sede y del cartel informativo en caso de que tenga alguno relacionado con el servicio del internet.
+
+Estoy atento a su respuesta, muchas gracias.

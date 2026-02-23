@@ -1,0 +1,3 @@
+Hola {name}, mi nombre es Juan Diego Rodríguez Guarín. Me comunico de parte de la gobernación de Antioquia de la secretaría del área de la infraestructura física y tecnológica, del proyecto de conectividad rural. 
+Espero que se encuentre muy bien, el motivo de mi mensaje es para consultarle sobre como le ha venido funcionando el servicio de internet en la sede {school}, si ha tenido alguna dificultad o si todo le funciona de manera correcta.
+Si me puede indicar por favor si ha estado insatisfecho, poco satisfecho, satisfecho o muy satisfecho. Estoy atento a su respuesta, muchas gracias.

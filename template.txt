@@ -1,0 +1,4 @@
+Hola {name}, mi nombre es Juan Diego Rodríguez Guarín. Me comunico de parte de la gobernación de Antioquia de la secretaría del área de la infraestructura física y tecnológica, del proyecto de conectividad rural. 
+Me comunico con usted para informarle que el día {date} de {month} vamos a realizar una visita técnica a la escuela {school} y quería saber si ese día usted va a estar disponible para recibirnos.
+Adicional a eso, quería saber si me puede brindar información de la vía, si el carro llega hasta la sede y si hay problemas de orden público.
+También quería pedirle si es posible que me envíe la ubicación de la sede para así llegar más fácilmente. Le afgradezco y estoy atento a su respuesta.
